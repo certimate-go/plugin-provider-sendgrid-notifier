@@ -1,0 +1,66 @@
+{
+  "provider_type": "sendgrid",
+  "repository": "certimate-go/plugin-provider-sendgrid-notifier",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "9c38d0b4f57ff4a0102f87ead451c91b9a9e6de7",
+  "build_run_id": "48041420596",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5852021,
+      "sha256": "7644d943edfa2f178dcf453eed6bc47cd28eb48201eb1b1db54521dd23c8005c"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5504655,
+      "sha256": "c84b6d2dfac5678b97977613641e1859e846cd71433a63a51d2649699693fa9f"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5806499,
+      "sha256": "2dc393a9e29e747942ffd187c9c52fa8ee8d17f119354c607026a7038e1cef5f"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5501501,
+      "sha256": "22e5914a90b451a0399fc84d6c7c9557a2f77f87287dc275900a60114327dad0"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5262375,
+      "sha256": "156f8797f1999ad57807f5af36d610fb6fc29b05f775f16cd5bd655bbfe9c554"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5615265,
+      "sha256": "225c959ee8285d57170175d4b67f70fbd6123ccdaa178a05efd177fb5ee7902a"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5945285,
+      "sha256": "b619a760626611849f82b3c25c0f89eebdf04dd084e4d62ae7cf004bdbc97eb7"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5351955,
+      "sha256": "1fdc4d763369a26882eac94f11b852b97e91286b3018d22980ea89afb7edff18"
+    }
+  ]
+}

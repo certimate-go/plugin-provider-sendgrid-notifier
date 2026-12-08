@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "sendgrid",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.sendgrid.access.apiKey",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "from",
+        "valueType": "text",
+        "labelKey": "plugin.sendgrid.access.from",
+        "required": true
+      },
+      {
+        "name": "to",
+        "valueType": "text",
+        "labelKey": "plugin.sendgrid.access.to",
+        "required": true
+      }
+    ]
+  }
+}

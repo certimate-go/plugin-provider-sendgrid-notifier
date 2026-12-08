@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "sendgrid",
+  "binary": "sendgrid.exe",
+  "capability": "notify",
+  "description": "Send email through the SendGrid API.",
+  "display_name_key": "plugin.sendgrid.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "sendgrid",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

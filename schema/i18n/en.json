@@ -1,0 +1,7 @@
+{
+  "plugin.sendgrid.name": "Twilio SendGrid",
+  "plugin.sendgrid.description": "Send email through the SendGrid API.",
+  "plugin.sendgrid.access.apiKey": "API key",
+  "plugin.sendgrid.access.from": "Sender address",
+  "plugin.sendgrid.access.to": "Recipient address"
+}

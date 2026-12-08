@@ -1,0 +1,7 @@
+{
+  "plugin.sendgrid.name": "Twilio SendGrid",
+  "plugin.sendgrid.description": "通过 SendGrid API 发送邮件。",
+  "plugin.sendgrid.access.apiKey": "API 密钥",
+  "plugin.sendgrid.access.from": "发件地址",
+  "plugin.sendgrid.access.to": "收件地址"
+}

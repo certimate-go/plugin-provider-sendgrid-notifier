@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "sendgrid",
+  "category": "notify",
+  "schema": {
+    "columns": []
+  }
+}
